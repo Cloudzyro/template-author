@@ -6,13 +6,13 @@ interface Props {
 }
 const { date, label } = Astro.props;
 const [y, m, d] = date.split("-").map(Number);
-const month = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { month: "short", timeZone: "UTC" });
-const full = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+const month = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" });
+const full = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 ---
 
 <time class="stamp" datetime={date} title={full}>
   {label && <span class="label">{label}</span>}
-  <span class="d tnum">{month} {d}</span>
+  <span class="d tnum">{d} {month}</span>
   <span class="y tnum">{y}</span>
 </time>
 

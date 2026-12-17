@@ -37,7 +37,7 @@ const schema = {
       <p class="hook">{b.hook}</p>
       <div class="buy">
         <h2 class="sr">Where to buy</h2>
-        <a class="btn btn-primary" href={b.buy[0].href} rel="noopener">{b.upcoming ? "Preorder" : "Buy"} from {b.buy[0].label.toLowerCase()}</a>
+        <a class="btn btn-primary" href={b.buy[0].href} rel="noopener">{b.upcoming ? "Pre-order" : "Buy"} from {b.buy[0].label.toLowerCase()}</a>
         <ul>
           {b.buy.slice(1).map((l) => <li><a class="text-link" href={l.href} rel="noopener">{l.label}</a></li>)}
         </ul>

@@ -9,8 +9,8 @@ A novelist's website with an upcoming release and preorder links, a page per boo
 ## What's included
 
 - Home page with the upcoming book large, its release date, a line of praise and preorder links, the backlist, the next events, a short bio and the newsletter
-- Books page and a page per book: cover, release date, publisher and pages, buy links (bookstore, online, ebook, audiobook), the synopsis, an excerpt, praise and formats with ISBNs
-- Book covers designed in code, each a distinct jacket with its own color and printed motif, so there are no images to license
+- Books page and a page per book: cover, release date, publisher and pages, buy links (bookshop, online, ebook, audiobook), the synopsis, an excerpt, praise and formats with ISBNs
+- Book covers designed in code, each a distinct jacket with its own colour and printed motif, so there are no images to license
 - Events page with upcoming and past events and RSVP links, split by date at build time
 - Press kit with publicist and agent contacts, short and long bios, assets and interviews; an about page with a portrait placeholder
 - Newsletter sign-up on the home page and its own page
@@ -34,7 +34,7 @@ pnpm preview
 - **Events:** add events with dates as `YYYY-MM-DD`. Upcoming and past are worked out when the site builds, so redeploy after an event to move it to the past list.
 - **Newsletter:** set `PUBLIC_NEWSLETTER_ENDPOINT` to your newsletter service's form address (Buttondown, ConvertKit, Formspree, a Supabase function or similar). The form sends `email` as form data. Without it the form uses `PUBLIC_FORM_ENDPOINT`, and with neither it shows a note and opens the visitor's email app addressed to the author's email.
 - **Site address:** set `SITE_URL` (for example `https://www.marianoduya.com`) so the sitemap, canonical links and social previews use your domain.
-- **Colors and fonts:** colors are CSS variables at the top of `src/styles/global.css`, with the dark mode values below them. Fonts are EB Garamond for headlines and quotes and Karla for everything else, self-hosted with Fontsource and imported in `src/layouts/Base.astro`.
+- **Colours and fonts:** colours are CSS variables at the top of `src/styles/global.css`, with the dark mode values below them. Fonts are EB Garamond for headlines and quotes and Karla for everything else, self-hosted with Fontsource and imported in `src/layouts/Base.astro`.
 - **Social preview image:** replace `public/og.png` (1200 x 630).
 
 Environment variables are read at build time. Locally, put them in `.env` (see `.env.example`):

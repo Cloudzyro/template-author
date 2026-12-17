@@ -25,12 +25,14 @@ No gradients on chrome, glows, gradient text, emoji, pill badges, uppercase trac
 ## Changes
 
 - Spacing: no change needed (4px scale, one row height per list)
-- Color: dark mode's primary button is now the off-white of the ramp with ink text; rose stays for links and the active nav underline
+- Colour: dark mode's primary button is now the off-white of the ramp with ink text; rose stays for links and the active nav underline
 - Copy: no change needed
 - Type: cover author names tracked 0.04em; EB Garamond at 400 for headlines, quotes and the excerpt, Karla at 400 and 500 for the interface
 - Layout: no change needed (split hero with the jacket, backlist on a shelf band, excerpt beside the praise)
 - Details: no change needed
-- Motion: no change needed (2px lift on backlist covers, color transitions, small press scale)
+- Motion: no change needed (2px lift on backlist covers, colour transitions, small press scale)
 
 screenshot-2: The Salt Archive book page, synopsis and excerpt beside praise and formats
 screenshot-3: Events page with upcoming readings and their date stamps
+
+UK rewrite (17 December 2026): Marian Oduya now grew up in Northumberland and lives in Norwich; UK events (Norwich, Edinburgh, Newcastle, Ludlow, York), bookshops, hardbacks, en-GB dates and times.

@@ -5,13 +5,13 @@ export const author = {
   name: "Marian Oduya",
   tagline: "Novelist",
   description:
-    "Marian Oduya is the author of three novels about families, small towns and the things people keep. Her fourth, The Salt Archive, is out April 13, 2027.",
+    "Marian Oduya is the author of three novels about families, small towns and the things people keep. Her fourth, The Salt Archive, is out on 13 April 2027.",
   shortBio:
-    "Marian Oduya grew up in a river town in western Pennsylvania and now lives in Providence, Rhode Island, where she teaches fiction two evenings a week. She is the author of three novels.",
+    "Marian Oduya grew up in a river town in Northumberland and now lives in Norwich, where she teaches fiction two evenings a week. She is the author of three novels.",
   longBio: [
-    "Marian Oduya grew up above her parents' hardware store in Calder Falls, Pennsylvania, a town of seven thousand people and one bridge. She studied history, worked for a decade in a county records office, and wrote her first novel in the hour before work.",
-    "That novel, The Quiet Years, followed four sisters across a hard winter and won the Fernhill First Novel Prize. Lantern Weather and Small Hours followed, and her stories have appeared in a handful of quarterlies.",
-    "She lives in Providence, Rhode Island, with her husband and a very old dog, and teaches fiction two evenings a week at a community writing center.",
+    "Marian Oduya grew up above her parents' hardware shop in Wenbeck, Northumberland, a town of seven thousand people and one bridge. She studied history, worked for a decade in a county record office, and wrote her first novel in the hour before work.",
+    "That novel, The Quiet Years, followed four sisters across a hard winter and won the Fernhill First Novel Prize. Lantern Weather and Small Hours followed, and her stories have appeared in a handful of literary magazines.",
+    "She lives in Norwich with her husband and a very old dog, and teaches fiction two evenings a week at a community writing centre.",
   ],
   email: "hello@marianoduya.example",
   agent: { name: "Ruth Delacourt", agency: "Delacourt and Finch Literary", email: "rights@delacourtfinch.example" },
@@ -52,7 +52,7 @@ export type Book = {
 
 // Buy links point to example.com. Replace them with your bookseller, publisher and audiobook links.
 const buy = (slug: string) => [
-  { label: "Your local bookstore", href: `https://example.com/bookstores/${slug}` },
+  { label: "Your local bookshop", href: `https://example.com/bookstores/${slug}` },
   { label: "Online bookseller", href: `https://example.com/books/${slug}` },
   { label: "Ebook", href: `https://example.com/ebook/${slug}` },
   { label: "Audiobook", href: `https://example.com/audio/${slug}` },
@@ -68,18 +68,18 @@ export const books: Book[] = [
     publisher: "Harrowgate Press",
     pages: 352,
     formats: [
-      { name: "Hardcover", isbn: "978-0-00-000001-1" },
+      { name: "Hardback", isbn: "978-0-00-000001-1" },
       { name: "Ebook", isbn: "978-0-00-000002-8" },
       { name: "Audiobook, read by the author", isbn: "978-0-00-000003-5" },
     ],
     hook: "A county archivist finds her own birth certificate filed under the wrong name, in a box marked for destruction.",
     synopsis: [
-      "Nell Okafor has spent eleven years in the basement of the Ashby County records office, deciding which pieces of other people's lives are worth keeping. Then a box from the flooded courthouse in Salt Fork turns up with her own birth certificate inside, under a name she has never heard.",
+      "Nell Okafor has spent eleven years in the basement of the Ashby county record office, deciding which pieces of other people's lives are worth keeping. Then a box from the flooded magistrates' court in Saltfleet turns up with her own birth certificate inside, under a name she has never heard.",
       "Over one wet spring, Nell follows the paper trail back to a town that no longer exists, a mother who kept everything and a father who kept nothing, and the summer of 1979 that both of them spent their lives not talking about.",
     ],
     excerpt: [
-      "The box had been marked for destruction in red grease pencil, twice, by two different hands. Nell set it on the sorting table anyway. Nobody had ever been fired for looking.",
-      "Inside were the usual things a flooded courthouse gives up: deeds gone soft as felt, a ledger of dog licenses, a single child's shoe. And in a manila folder that had somehow stayed dry, a birth certificate with her own date and her own hospital and a name that was not hers.",
+      "The box had been marked for destruction in red chinagraph pencil, twice, by two different hands. Nell set it on the sorting table anyway. Nobody had ever been fired for looking.",
+      "Inside were the usual things a flooded courthouse gives up: deeds gone soft as felt, a ledger of dog licences, a single child's shoe. And in a manila folder that had somehow stayed dry, a birth certificate with her own date and her own hospital and a name that was not hers.",
     ],
     praise: [
       { quote: "Oduya writes about paper the way other novelists write about weather: as the thing that decides everything.", source: "Early reader, The Fernhill Review" },
@@ -96,7 +96,7 @@ export const books: Book[] = [
     publisher: "Harrowgate Press",
     pages: 304,
     formats: [
-      { name: "Hardcover", isbn: "978-0-00-000011-0" },
+      { name: "Hardback", isbn: "978-0-00-000011-0" },
       { name: "Paperback", isbn: "978-0-00-000012-7" },
       { name: "Ebook", isbn: "978-0-00-000013-4" },
     ],
@@ -110,7 +110,7 @@ export const books: Book[] = [
     ],
     praise: [
       { quote: "A small book with an enormous heart. Oduya has a gift for the conversations people have only at three in the morning.", source: "The Northern Quarterly" },
-      { quote: "Tender without a drop of sentimentality.", source: "Atlantic Seaboard Review of Books" },
+      { quote: "Tender without a drop of sentimentality.", source: "The Coastline Review of Books" },
     ],
     buy: buy("small-hours"),
     cover: { bg: "#e9e1cf", ink: "#2a2a33", accent: "#b2452f", motif: "window" },
@@ -123,13 +123,13 @@ export const books: Book[] = [
     publisher: "Harrowgate Press",
     pages: 368,
     formats: [
-      { name: "Hardcover", isbn: "978-0-00-000021-9" },
+      { name: "Hardback", isbn: "978-0-00-000021-9" },
       { name: "Paperback", isbn: "978-0-00-000022-6" },
       { name: "Ebook", isbn: "978-0-00-000023-3" },
     ],
     hook: "Three generations of a ferry-running family, and the storm that ended the crossing.",
     synopsis: [
-      "For sixty years the Abara family ran the only ferry across the Monongah, until a bridge, a storm and a quarrel ended it in the same autumn.",
+      "For sixty years the Abara family ran the only ferry across the Wen, until a bridge, a storm and a quarrel ended it in the same autumn.",
       "Told by a grandmother, a son and a granddaughter in turn, Lantern Weather is a novel about work, about rivers and about who gets to tell a family's story.",
     ],
     excerpt: ["My grandmother said the river had two voices, and that you only heard the second one if you were about to do something foolish."],
@@ -171,12 +171,12 @@ export type Event = { date: string; time: string; title: string; venue: string; 
 
 // Dates in YYYY-MM-DD. Past events move to the Past list by themselves at build time.
 export const events: Event[] = [
-  { date: "2027-04-13", time: "7:00 pm", title: "Launch: The Salt Archive", venue: "Lake Street Books", city: "Providence, RI", note: "In conversation with Dana Wells", rsvp: "https://example.com/events/salt-archive-launch" },
-  { date: "2027-04-16", time: "6:30 pm", title: "Reading and signing", venue: "The Corner Bookshop", city: "Boston, MA", rsvp: "https://example.com/events/corner-bookshop" },
-  { date: "2027-04-22", time: "7:00 pm", title: "In conversation with Hollis Grant", venue: "Riverbend Public Library", city: "Pittsburgh, PA", note: "Free, with the library's spring series", rsvp: "https://example.com/events/riverbend" },
-  { date: "2027-05-08", time: "2:00 pm", title: "Panel: Writing small towns", venue: "Hudson Valley Book Festival", city: "Kingston, NY" },
-  { date: "2026-10-17", time: "7:00 pm", title: "Small Hours paperback reading", venue: "Paper Moon Books", city: "Hartford, CT" },
-  { date: "2026-06-03", time: "6:00 pm", title: "Fiction workshop", venue: "Westminster Writing Center", city: "Providence, RI" },
+  { date: "2027-04-13", time: "7pm", title: "Launch: The Salt Archive", venue: "Lake Street Books", city: "Norwich", note: "In conversation with Dana Wells", rsvp: "https://example.com/events/salt-archive-launch" },
+  { date: "2027-04-16", time: "6.30pm", title: "Reading and signing", venue: "The Corner Bookshop", city: "Edinburgh", rsvp: "https://example.com/events/corner-bookshop" },
+  { date: "2027-04-22", time: "7pm", title: "In conversation with Hollis Grant", venue: "Riverbend Library", city: "Newcastle upon Tyne", note: "Free, with the library's spring series", rsvp: "https://example.com/events/riverbend" },
+  { date: "2027-05-08", time: "2pm", title: "Panel: Writing small towns", venue: "Marches Book Festival", city: "Ludlow" },
+  { date: "2026-10-17", time: "7pm", title: "Small Hours paperback reading", venue: "Paper Moon Books", city: "York" },
+  { date: "2026-06-03", time: "6pm", title: "Fiction workshop", venue: "St Giles Writing Centre", city: "Norwich" },
 ];
 
 export const press = {
@@ -188,7 +188,7 @@ export const press = {
   ],
   interviews: [
     { outlet: "The Northern Quarterly", title: "Marian Oduya on archives, rivers and the hour before work", date: "2024-04-02" },
-    { outlet: "Midland Public Radio", title: "Bookends: Small Hours", date: "2024-03-12" },
+    { outlet: "Midland Community Radio", title: "Bookends: Small Hours", date: "2024-03-12" },
     { outlet: "The Fernhill Review", title: "Debut of the year: a conversation", date: "2018-05-20" },
   ],
 };
